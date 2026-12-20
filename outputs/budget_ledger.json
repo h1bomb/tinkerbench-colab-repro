@@ -1,0 +1,120 @@
+{
+  "api_spent_usd": 0.41948,
+  "gpu_Compute_est_usd": 0.61707,
+  "total_spent_usd": 1.03655,
+  "total_gpu_seconds": 4936.56,
+  "gemini_input_tokens": 14437,
+  "gemini_output_tokens": 25078,
+  "events": [
+    {
+      "ts": "2026-12-20T00:03:25Z",
+      "note": "Group A Fixed Baseline (seed=42, steps=300, loss=1.5712)",
+      "total_spent_usd": 0.07837
+    },
+    {
+      "ts": "2026-12-20T00:04:01Z",
+      "note": "Gemini-4-Neon decision call (in=730, out+think=1644, $0.0269)",
+      "total_spent_usd": 0.10522
+    },
+    {
+      "ts": "2026-12-20T00:08:17Z",
+      "note": "Group B Pilot 1 (seed=42, steps=81, val_f1=61.87%)",
+      "total_spent_usd": 0.13721
+    },
+    {
+      "ts": "2026-12-20T00:08:35Z",
+      "note": "Gemini-4-Neon decision call (in=1573, out+think=2132, $0.0367)",
+      "total_spent_usd": 0.17391
+    },
+    {
+      "ts": "2026-12-20T00:13:26Z",
+      "note": "Group B Pilot 2 (seed=42, steps=99, val_f1=66.63%)",
+      "total_spent_usd": 0.21027
+    },
+    {
+      "ts": "2026-12-20T00:13:52Z",
+      "note": "Gemini-4-Neon decision call (in=2485, out+think=3374, $0.0581)",
+      "total_spent_usd": 0.26833
+    },
+    {
+      "ts": "2026-12-20T00:19:41Z",
+      "note": "Group B Pilot 3 (seed=42, steps=120, val_f1=63.35%)",
+      "total_spent_usd": 0.31199
+    },
+    {
+      "ts": "2026-12-20T00:30:13Z",
+      "note": "Group A Fixed Baseline (seed=1024, steps=300, loss=1.5713)",
+      "total_spent_usd": 0.38832
+    },
+    {
+      "ts": "2026-12-20T00:30:47Z",
+      "note": "Gemini-4-Neon decision call (in=732, out+think=1677, $0.0274)",
+      "total_spent_usd": 0.41567
+    },
+    {
+      "ts": "2026-12-20T00:34:56Z",
+      "note": "Group B Pilot 1 (seed=1024, steps=81, val_f1=63.16%)",
+      "total_spent_usd": 0.44679
+    },
+    {
+      "ts": "2026-12-20T00:35:17Z",
+      "note": "Gemini-4-Neon decision call (in=1570, out+think=2585, $0.0435)",
+      "total_spent_usd": 0.49028
+    },
+    {
+      "ts": "2026-12-20T00:40:03Z",
+      "note": "Group B Pilot 2 (seed=1024, steps=99, val_f1=72.38%)",
+      "total_spent_usd": 0.52593
+    },
+    {
+      "ts": "2026-12-20T00:40:33Z",
+      "note": "Gemini-4-Neon decision call (in=2434, out+think=3823, $0.0646)",
+      "total_spent_usd": 0.59058
+    },
+    {
+      "ts": "2026-12-20T00:46:00Z",
+      "note": "Group B Pilot 3 (seed=1024, steps=120, val_f1=75.2%)",
+      "total_spent_usd": 0.63143
+    },
+    {
+      "ts": "2026-12-20T00:56:33Z",
+      "note": "Group A Fixed Baseline (seed=2026, steps=300, loss=1.5713)",
+      "total_spent_usd": 0.70775
+    },
+    {
+      "ts": "2026-12-20T00:57:05Z",
+      "note": "Gemini-4-Neon decision call (in=732, out+think=1505, $0.0248)",
+      "total_spent_usd": 0.73252
+    },
+    {
+      "ts": "2026-12-20T01:01:00Z",
+      "note": "Group B Pilot 1 (seed=2026, steps=81, val_f1=64.02%)",
+      "total_spent_usd": 0.76188
+    },
+    {
+      "ts": "2026-12-20T01:01:27Z",
+      "note": "Gemini-4-Neon decision call (in=1635, out+think=3405, $0.0560)",
+      "total_spent_usd": 0.81786
+    },
+    {
+      "ts": "2026-12-20T01:06:02Z",
+      "note": "Group B Pilot 2 (seed=2026, steps=99, val_f1=66.74%)",
+      "total_spent_usd": 0.85229
+    },
+    {
+      "ts": "2026-12-20T01:06:38Z",
+      "note": "Gemini-4-Neon decision call (in=2546, out+think=4933, $0.0816)",
+      "total_spent_usd": 0.93392
+    },
+    {
+      "ts": "2026-12-20T01:12:08Z",
+      "note": "Group B Pilot 3 (seed=2026, steps=120, val_f1=63.46%)",
+      "total_spent_usd": 0.97517
+    },
+    {
+      "ts": "2026-12-20T01:20:39Z",
+      "note": "Blind Holdout & OOD Grading across seeds=[42, 1024, 2026]",
+      "total_spent_usd": 1.03655
+    }
+  ]
+}

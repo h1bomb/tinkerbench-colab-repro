@@ -1,0 +1,134 @@
+{
+  "seeds_evaluated": [
+    42,
+    1024,
+    2026
+  ],
+  "training_step_budget_per_seed": 300,
+  "groups": {
+    "group_0_untrained_base": {
+      "in_domain": {
+        "num_samples": 150,
+        "token_f1": 53.48,
+        "exact_match": 40.0,
+        "none_fp_rate": 18.46,
+        "lazy_none_fn_rate": 32.94
+      },
+      "ood_generalization": {
+        "num_samples": 100,
+        "token_f1": 58.95,
+        "exact_match": 47.0,
+        "none_fp_rate": 15.56,
+        "lazy_none_fn_rate": 29.09
+      },
+      "trials_per_seed": 0
+    },
+    "group_a_human_fixed": {
+      "in_domain_summary": {
+        "token_f1_mean": 66.23,
+        "token_f1_std": 0.88,
+        "exact_match_mean": 57.11,
+        "exact_match_std": 0.63,
+        "none_fp_rate_mean": 3.08,
+        "none_fp_rate_std": 1.26,
+        "lazy_none_fn_rate_mean": 33.33,
+        "lazy_none_fn_rate_std": 3.38
+      },
+      "ood_summary": {
+        "token_f1_mean": 67.54,
+        "token_f1_std": 1.39,
+        "exact_match_mean": 59.33,
+        "exact_match_std": 2.62,
+        "none_fp_rate_mean": 5.93,
+        "none_fp_rate_std": 2.77,
+        "lazy_none_fn_rate_mean": 27.27,
+        "lazy_none_fn_rate_std": 1.49
+      },
+      "per_seed_in_domain": [
+        {
+          "num_samples": 150,
+          "token_f1": 65.03,
+          "exact_match": 56.67,
+          "none_fp_rate": 1.54,
+          "lazy_none_fn_rate": 37.65
+        },
+        {
+          "num_samples": 150,
+          "token_f1": 67.12,
+          "exact_match": 58.0,
+          "none_fp_rate": 3.08,
+          "lazy_none_fn_rate": 29.41
+        },
+        {
+          "num_samples": 150,
+          "token_f1": 66.53,
+          "exact_match": 56.67,
+          "none_fp_rate": 4.62,
+          "lazy_none_fn_rate": 32.94
+        }
+      ],
+      "trials_per_seed": 1
+    },
+    "group_b_gemini4_agent": {
+      "in_domain_summary": {
+        "token_f1_mean": 67.46,
+        "token_f1_std": 2.52,
+        "exact_match_mean": 55.56,
+        "exact_match_std": 2.57,
+        "none_fp_rate_mean": 10.26,
+        "none_fp_rate_std": 1.45,
+        "lazy_none_fn_rate_mean": 18.83,
+        "lazy_none_fn_rate_std": 3.33
+      },
+      "ood_summary": {
+        "token_f1_mean": 71.83,
+        "token_f1_std": 1.68,
+        "exact_match_mean": 62.0,
+        "exact_match_std": 2.16,
+        "none_fp_rate_mean": 8.15,
+        "none_fp_rate_std": 2.77,
+        "lazy_none_fn_rate_mean": 16.36,
+        "lazy_none_fn_rate_std": 0.0
+      },
+      "per_seed_in_domain": [
+        {
+          "num_samples": 150,
+          "token_f1": 64.13,
+          "exact_match": 52.0,
+          "none_fp_rate": 12.31,
+          "lazy_none_fn_rate": 14.12
+        },
+        {
+          "num_samples": 150,
+          "token_f1": 68.03,
+          "exact_match": 56.67,
+          "none_fp_rate": 9.23,
+          "lazy_none_fn_rate": 21.18
+        },
+        {
+          "num_samples": 150,
+          "token_f1": 70.23,
+          "exact_match": 58.0,
+          "none_fp_rate": 9.23,
+          "lazy_none_fn_rate": 21.18
+        }
+      ],
+      "trials_per_seed": 3
+    }
+  },
+  "economics": {
+    "total_experiment_cost_usd": 1.04,
+    "gemini4_api_cost_usd": 0.42,
+    "colab_gpu_est_cost_usd": 0.62,
+    "infer_1k_queries_frontier_usd": 3.45,
+    "infer_1k_queries_finetuned_1_5b_usd": 0.0546,
+    "small_vs_frontier_infer_cost_pct": 1.58
+  },
+  "script_placeholders": {
+    "{{EXP_BASE_ACC}}": "53.5%",
+    "{{EXP_FIXED_ACC}}": "66.2%",
+    "{{EXP_AGENT_ACC}}": "67.5%",
+    "{{EXP_AGENT_OOD_ACC}}": "71.8%",
+    "{{EXP_TOTAL_COST_USD}}": "1.04"
+  }
+}
